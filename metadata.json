@@ -1,0 +1,7 @@
+{
+  "name": "拟真手机AI伴侣",
+  "description": "极简黑白美学拟真手机操作系统，内置真人感AI伴侣聊天、记忆库、世界书设定集、自定义主题与壁纸、购物等应用，桌面图标小组件可自由拖拽排布。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
